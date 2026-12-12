@@ -1,7 +1,9 @@
 # 10 Study of socket programming and client-server model Code-blocks
 STUDY OF SOCKET PROGRAMMING AND CLIENT SERVER MODEL
 # Socket Programming: Client-Server Data Transfer
+**Name : Nancy Caroleine P R**
 
+**Reg No : 212223060181**
 ## 🎯 AIM
 To write a Socket program to transfer data between Client and Server.
 
